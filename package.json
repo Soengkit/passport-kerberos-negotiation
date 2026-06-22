@@ -13,7 +13,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git://github.com/nugaon/passport-kerberos-negotiation.git"
+    "url": "git+https://github.com/nugaon/passport-kerberos-negotiation.git"
   },
   "bugs": {
     "url": "https://github.com/nugaon/passport-kerberos-negotiation/issues"
